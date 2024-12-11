@@ -202,6 +202,50 @@ Notes:
 -The respawn mechanic worked as intended, resetting the player to the correct starting point or checkpoint.
 -This test confirms that the lava hazard is functioning correctly, adding an appropriate challenge to the level.
 
+Evaluation:
+
+Objective: This section evaluates the progress made in developing the game against the initial features and requirements.
+
+Jumping: The jumping mechanic is fully implemented and performs as intended. The player can navigate obstacles like lava and gaps effectively, making this a key traversal feature in the game. The jump responsiveness aligns with the initial requirements for smooth and precise movement.
+
+Running: Running mechanics allow the player to move left and right seamlessly across the platforms. This feature meets the requirement for basic player mobility, providing a solid foundation for navigation.
+Interaction Elements
+
+Collecting Coins: Coins disappear upon contact with the player, and the score updates instantly. This interaction fulfills the design requirement of rewarding player exploration and progression.
+
+Hazard Interaction (Lava): Lava functions as intended, acting as a penalty mechanic. Contact with lava results in damage to the player, This feature introduces an appropriate level of challenge and satisfies the design requirement for hazards.
+
+Environmental Design
+Boundaries: The game enforces boundaries effectively, preventing the player from moving outside the intended playable area. This ensures that gameplay occurs within the designed environment, meeting level design constraints.
+
+Platforms: Platforms are placed correctly and interact well with the player's movement mechanics, supporting smooth traversal and gameplay challenges.
+
+Aesthetic and Feedback: The visuals for the character, platforms, background, and hazards align well with the intended game style.
+
+Animations: (jumping, collecting coins) provide responsive feedback, enhancing the player's experience and meeting the aesthetic requirements.
+
+Unmet or Partially Met Requirements:
+
+Enemy Interactions:
+
+The game uses lava as an environmental hazard, acting as an enemy that causes the player to die when they fall into it. This mechanic is functioning as intended, with the player losing a life when contact with the lava, which serves as a key challenge in the game. However, the implementation of a more complex enemy system (like AI-controlled enemies) is still missing, and this could be added in future updates to increase the level of difficulty and interaction within the game.
+
+Lives System:
+
+The lives system is partially implemented. When the player dies, the game should restart the player from the point where they died, allowing for a smoother and less frustrating gameplay experience. However, this feature is not fully working as expected, and the player is sometimes returned to the beginning of the level instead of resuming from the death point. Additionally, the game should have a more consistent system where, after the player's second death, they are returned to the start of the level. While this feature is partially functional, it still requires some work to ensure that the transition between death states is seamless and works in all cases.
+
+Advanced Features: Power-ups or additional bonus mechanics have not been added. While not essential to the current gameplay, they could enhance depth and replayability in future versions.
+
+Improvements and Future Considerations: Introduce additional effects or animations such as death animations when falling into the lava or animations when the player succeeds in collecting a coin as well as implementing more levels in the game which progressively get harder and harder as the game goes on to provide a challenge for the player.
+
+
+Expand Levels: Adding multiple levels or varying platform layouts can provide additional challenges and variety in the future to develop the game further in the future.
+
+Bug Fixes and Testing: Addressed collision detection issues and glitches that occurred during the game play such as falling through the platforms, instead of landing on top of the platforms and the main character zooming straight forward when the right key was pressed and zooming straight to the top when the upwards arrow key was pressed. This meant my character was not colliding with the platforms correctly and their was major issues with the collision detection.
+
+Overall Assessment
+
+The game successfully meets the core features and requirements outlined in the design documentation. The mechanics function smoothly, and the game provides a cohesive experience with responsive feedback and consistent visuals. While some advanced features like enemies or power-ups are missing, the game achieves its primary goals and offers a complete and enjoyable experience. Future updates can build on this strong foundation to expand gameplay possibilities and refine the overall design.
 
 
 
