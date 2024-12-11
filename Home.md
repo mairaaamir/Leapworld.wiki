@@ -75,6 +75,72 @@ Image of my background: https://raw.githubusercontent.com/mairaaamir/Leapworld/m
 
 Description: The background sets the scene for the game, providing a visual context that enhances the player’s experience. It creates a feeling of depth, as the player can see the environment shifting as they move through the level. The background helps immerse the player in the world of the game and provides a dynamic setting for the action.
 
+Use Case 1: Jumping Mechanic
+
+Title: Jumping in the Game
+
+Who’s Involved: The Player (controlling the character)
+
+What You Want to Do: You want to jump over things like lava or gaps between platforms so you can keep moving forward.
+
+Before You Jump:
+
+You’re controlling the main character (a raccoon), and the character is on solid ground or a platform that allows jumping.
+You’re ready to press the jump button (like the arrow pointing upwards on your keyboard).
+
+What Happens When You Press Jump:
+
+You press the jump button.
+The raccoon’s jump animation plays, and it starts jumping up (you’ll see the character go into the air, just like in the "jumping" image).
+The raccoon clears obstacles like gaps or lava.
+The raccoon lands smoothly on the next platform or hits the ground, ready to move again.
+
+What Could Go Wrong:
+
+If you jump too late or don’t press the jump button in time, the raccoon might land in lava or miss the platform entirely.
+If the jump isn’t high enough, you might not clear the gap, and the character will fail to make it across.
+
+What’s the Result:
+
+If you time it right, the raccoon safely makes it past obstacles and moves on to the next area of the level.
+
+Use Case 2: Collecting Coins
+
+Title: Collecting Coins to Score Points
+
+Who’s Involved: The Player (the one controlling the raccoon)
+
+What You Want to Do: You want to collect coins that are scattered across the level platforms to earn points.
+
+Before You Collect a Coin:
+
+The coins are scattered around the platforms, and you can see them shining, tempting you to grab them.
+You’re ready to guide the raccoon toward the coins, either by running or jumping toward them.
+
+What Happens When You Collect a Coin:
+
+You move the raccoon close enough to the coin.
+The raccoon touches the coin, and the coin disappears.
+Your score goes up.
+
+What Could Go Wrong:
+
+If you miss the coin (maybe you jump too early or too late), it’ll stay where it is, and you won’t get the points.
+
+What’s the Result:
+
+Once you collect a coin, your score goes up, giving you a sense of accomplishment and encouraging you to find more coins hidden throughout the level.
+
+Why This Matters for the Game:
+
+These two mechanics—jumping and coin collection—are the backbone of the gameplay. Jumping lets you move through the levels, avoiding dangers and reaching new heights. Collecting coins, on the other hand, makes the game more rewarding and motivates you to explore every part of the level. Both mechanics are fun and add layers of challenge, making the game more exciting.
+
+Testing of features. screenshots and blackbox testing:
+
+
+
+
+
 
 
 
