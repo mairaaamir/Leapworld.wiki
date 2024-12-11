@@ -137,6 +137,17 @@ These two mechanics—jumping and coin collection—are the backbone of the game
 
 Testing of features. screenshots and blackbox testing:
 
+Test 1: Jumping Over Lava
+
+Predicted Result: When the player presses the jump button near lava, the character should successfully jump over it and land on the next platform.
+
+Actual Result: The player successfully jumps over the lava and lands on the next platform.
+
+Screenshot:
+
+<img width="524" alt="jump screenshot" src="https://github.com/user-attachments/assets/b29fefc5-0d52-4fa5-9919-70b813c35b5d" />
+
+
 
 
 
