@@ -40,9 +40,48 @@ Lives Display: The hearts (representing lives) are displayed in the top-left cor
 
 Target audience: The target audience for my Leapworld are younger children aged between 5-8, at this age is crucial for their brain development and crucial learning time, therefore games could be a fun way for kids to learn and have fun at the same time, therefore my game can be a fun little activity for the children because my game is not too overly complicated, its simple and straightforward easy for children to learn how to play.
 
-Level designs:
+Level designs: The following images represent the key assets used in the design of the game levels. These assets form the core components of the game world and help create the interactive experience for the player. Each image corresponds to a specific element within the game's environment. 
 
-Heres the image of my main character: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/raccoon/run/run0001.png
+Heres the image of my main character running: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/raccoon/run/run0001.png
+
+Description: This is an animation frame showing the main character in a running pose. The running animation happens when the player moves the character horizontally across the screen. It is designed to be smooth and dynamic, giving the character a sense of speed. The movement mechanics are an essential part of the gameplay, helping the player to navigate through the game world efficiently.
+
+
+
+Image of my main character jumping: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/jump0011.png
+
+Description: This is an animation frame showing the raccoon jumping. Jumping is one of the core mechanics, allowing the character to overcome obstacles like platforms or lava. The animation is designed for the upward motion and gravity’s pull as the character ascends and descends. Jumping is essential for navigating different levels and reaching higher platforms.
+
+
+
+Image of my platforms: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/grass_block.png
+
+Description: The grass block is the primary platform on which the main character runs, jumps, and interacts. These platforms are the foundation of the game world, forming the paths the character follows. They are placed at varying heights and distances, creating challenges and opportunities for the player to jump, land. The grass block represents the basic, solid surface of the game environment.
+
+
+
+Image of my lava: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/lava.png
+
+Description: Lava represents a hazardous element in the game. The player must avoid lava pits to survive. If the character touches the lava, it results in a penalty, such as losing health or restarting the level. The lava is animated with a glowing, fiery effect to emphasize its danger. The challenge lies in the timing of jumps and movement to avoid falling into the lava.
+
+
+
+Image of my coins: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/goldCoin1.png
+
+Description: Coins are collectible items scattered throughout the game levels. Collecting coins adds a rewarding element to the gameplay, motivating the player. They can be used for scoring or to unlock upgrades and new features in the game. The gold coin is designed with a shiny, eye-catching appearance to make it visually appealing and noticeable in the game environment.
+
+
+Image of my background: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/bg.png
+
+Description: The background sets the scene for the game, providing a visual context that enhances the player’s experience. It creates a feeling of depth, as the player can see the environment shifting as they move through the level. The background helps immerse the player in the world of the game and provides a dynamic setting for the action.
+
+
+
+
+
+
+
+
 
 
 
