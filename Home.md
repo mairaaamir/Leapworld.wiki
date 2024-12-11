@@ -147,8 +147,60 @@ Screenshot:
 
 <img width="524" alt="jump screenshot" src="https://github.com/user-attachments/assets/b29fefc5-0d52-4fa5-9919-70b813c35b5d" />
 
+Notes: 
+-The jump mechanic was responsive, triggering immediately upon pressing the jump button.
+-The arc of the jump was smooth and sufficient to clear the width of the lava without difficulty.
+-The landing on the next platform was precise, with no clipping or sliding issues.
+-Lava collision detection worked correctly; the player did not take damage while in mid-air above the lava.
+-Overall, this test confirms that the jumping mechanic functions well for navigating over obstacles like lava.
 
+Test 2: Running
 
+Predicted Result: The character should move smoothly left or right when the appropriate button is pressed and stop when the button is released.
+
+Actual Result: The character runs smoothly in the chosen direction and stops appropriately.
+
+Screenshot:
+
+<img width="689" alt="run ss" src="https://github.com/user-attachments/assets/09a8f602-841e-418e-af15-4c85b3f1cb0a" />
+
+Notes:
+-The running mechanic was smooth, with no delays or stuttering in character movement.
+-Directional inputs for running left and right were responsive, and the character stopped moving immediately upon releasing the key.
+-The running animation played consistently, matching the movement speed of the character.
+-Collision detection with platforms worked correctly; the character stayed grounded and did not fall through.
+-This test confirms that running mechanics are working and provide a good foundation for player navigation.
+
+Test 3: Collecting Coins
+
+Predicted Result: When the player touches a coin, the coin should disappear, and the score should increase by 1.
+
+Actual Result: The coin disappears upon collection, and the score increases correctly.
+
+Screenshot:
+
+<img width="489" alt="coin ss" src="https://github.com/user-attachments/assets/52fd98ec-c01f-4d74-9cc2-683716d03877" />
+
+Notes:
+-When the player collided with the coin, the coin disappeared, indicating proper collision detection and event handling.
+-The score updated immediately and accurately, with no lag or glitches in the UI.
+-Overall, this test demonstrates that the coin collection system is fully operational and enhances the gameplay by providing clear feedback and progression incentives.
+
+Test 4: Falling into Lava
+
+Predicted Result: If the player touches the lava, they lose health, respawn, or the game ends based on your game mechanics.
+
+Actual Result: The character loses health, respawns, or the game ends correctly upon falling into the lava.
+
+Screenshot:
+
+<img width="644" alt="lava ss" src="https://github.com/user-attachments/assets/cfc0c14e-8d4c-4a88-8aba-73f399306a3e" />
+
+Notes:
+-Collision detection with the lava was accurate, the character took damage.
+-The game ends upon touching lava and all related UI elements displayed correctly.
+-The respawn mechanic worked as intended, resetting the player to the correct starting point or checkpoint.
+-This test confirms that the lava hazard is functioning correctly, adding an appropriate challenge to the level.
 
 
 
