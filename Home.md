@@ -38,6 +38,10 @@ Health and Lives Display: In the game, the Health of the raccoon character is re
 
 Lives Display: The hearts (representing lives) are displayed in the top-left corner of the screen. Each heart icon represents one life, and they are spaced out horizontally. The number of hearts displayed corresponds to the remaining lives. When the raccoon falls into the lava or misses a jump, it loses a life, and one heart icon will disappear from the display. If the player collects all the coins and reaches the top, level completed message appears in red.
 
+Target audience: The target audience for my Leapworld are younger children aged between 5-8, at this age is crucial for their brain development and crucial learning time, therefore games could be a fun way for kids to learn and have fun at the same time, therefore my game can be a fun little activity for the children because my game is not too overly complicated, its simple and straightforward easy for children to learn how to play.
+
+
+
 
 
 
