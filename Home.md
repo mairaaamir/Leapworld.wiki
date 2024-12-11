@@ -40,6 +40,12 @@ Lives Display: The hearts (representing lives) are displayed in the top-left cor
 
 Target audience: The target audience for my Leapworld are younger children aged between 5-8, at this age is crucial for their brain development and crucial learning time, therefore games could be a fun way for kids to learn and have fun at the same time, therefore my game can be a fun little activity for the children because my game is not too overly complicated, its simple and straightforward easy for children to learn how to play.
 
+Level designs:
+
+Heres the image of my main character: https://raw.githubusercontent.com/mairaaamir/Leapworld/main/raccoon/run/run0001.png
+
+
+
 
 
 
